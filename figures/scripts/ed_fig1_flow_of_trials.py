@@ -2,6 +2,7 @@
 
 Reads   data/derived/trials.pkl, direct_comparison_trials.pkl, comparisons.pkl, highest_dose.pkl, approved_dose.pkl,
         approved_dose_side_effects.pkl, medicines.pkl and cancer_times.pkl; data/readings/; results/deaths_and_serious_events.csv
+        and already_well.csv
 Writes  figures/output/ed_fig1_flow_of_trials.png and .pdf
 """
 
@@ -45,6 +46,7 @@ if __name__ == "__main__":
     read = lambda name: pd.DataFrame([json.loads(q) for q in open(READINGS / name)])
     C1, C2, CT = read("cancer.jsonl"), read("cancer_time.jsonl"), rd("cancer_times.pkl")
     side = n(half(rd("approved_dose_side_effects.pkl")))
+    well = pd.read_csv(RESULTS / "already_well.csv").set_index("group").trials.dropna().astype(int)
     fig, ax = plt.subplots(figsize=(11.6, 7.9))
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 100)
@@ -97,27 +99,39 @@ if __name__ == "__main__":
     right = lambda y: arrow(97.5, y, 95, y)
     left_ = lambda y: arrow(60, y, 62, y)
     line = lambda x, y: ax.plot(x, y, color="#6d6d6d", lw=1.1, solid_capstyle="butt", zorder=0)
-    line([56, 60, 60], [81, 81, 20.5])
-    line([97.5, 97.5], [77, 20.5])
+    line([56, 60, 60], [81, 81, 21.5])
+    line([97.5, 97.5], [77, 21.5])
     box(
         62,
-        53,
+        66.5,
         33,
-        14,
+        8,
+        f"People already well: {well['found by the search of words']} trials\nfound by their words, {well['all trials']} used",
+        face=pale,
+    )
+    box(
+        62,
+        50,
+        33,
+        13.5,
         f"Two or more doses side by side,\nwith or without placebo\ndeaths: {int(D[('death', 'all')]):,} trials\nserious adverse events: {int(D[('serious event', 'all')]):,} trials",
         face=warm,
     )
-    box(62, 37, 33, 10, f"Approved dose and half of it,\nside effects by name: {side} trials", face=warm)
+    box(62, 36.5, 33, 10, f"Approved dose and half of it,\nside effects by name: {side} trials", face=warm)
     box(
         62,
         10,
         33,
-        21,
+        23,
         f"Cancer (phase 1 excluded)\nresponses: {len(C1)} trials read,\n{int((~C1.use).sum())} left out, {int(C1.use.sum())} used\nmedian times: {len(C2)} more read,\n{int((~C2.use).sum())} left out, {CT.nct.nunique()} trials used",
         face="#e6f7f2",
     )
-    [left_(y) for y in (60, 42, 20.5)]
-    [right(y) for y in (60, 20.5)]
-    for x, t in ((13, "Benefit, highest dose = 100%"), (42.5, "Benefit, approved dose = 100%"), (78.5, "Harm, deaths, cancer")):
+    [left_(y) for y in (70.5, 56.75, 41.5, 21.5)]
+    [right(y) for y in (56.75, 21.5)]
+    for x, t in (
+        (13, "Benefit, highest dose = 100%"),
+        (42.5, "Benefit, approved dose = 100%"),
+        (78.5, "People already well, harm, cancer"),
+    ):
         ax.text(x, 5.5, t, ha="center", fontsize=9.5, fontweight="bold", color=INK)
     save(fig, "ed_fig1_flow_of_trials")

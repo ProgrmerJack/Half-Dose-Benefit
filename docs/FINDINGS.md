@@ -108,58 +108,72 @@ Every number that the paper reports, recomputed from the files in `results/` and
 | 101 | goals, difference | difference 11 points, 5–16 |
 | 102 | goals, legend | (half the dose, 92 trials; a third or less, 67 trials) |
 | 103 | goals, shifted | the hardest goal would keep 81% at half the dose |
-| 104 | passed | the approved dose beat placebo (two-sided *P* < 0.05) in 211 of the 236 that tested both, and half of it did so in 186 of these (88%, 83–92%) and in 131 of the 140 in phase 3 (94%) |
-| 105 | told apart | Only 36 of the 236 (15%, 10–21%) showed the approved dose to be better than half of it, and for 77 of 104 medicines no trial did |
-| 106 | participants needed | takes about 30 times (22–42) as many participants |
-| 107 | abstract, new medicine | passes this test on existing trials for 60 of 96 medicines and is shown to fall short for none |
-| 108 | new medicine | For 96 medicines the approved dose beat placebo. For 60, including semaglutide |
-| 109 | new medicine, others | had half the dose kept 82% of the effect of every medicine, 59 would have been expected to pass in trials of this size, and had it kept exactly half, two. For the other 36 the trials cannot tell, and for a few, such as febuxostat (48%, 37–59%) |
-| 110 | new medicine, against placebo | Half the dose also beat placebo, for 84 of the 96 medicines |
-| 111 | new medicine, stricter | With two-thirds of the effect as the standard, 28 passed and two were shown to keep less |
-| 112 | new medicine, fixed margin | a stricter rule that 26 medicines met |
-| 113 | new medicine, labels | for 60 medicines the trials already show that it is more than half of the effect |
-| 114 | directions read | The main outcomes of the other 165 were read as well |
-| 115 | directions read | 20 more trials were left out on this reading |
-| 116 | 100 patients | In the 68 trials whose main outcome was the number of people who reached a goal |
-| 117 | 100 patients | 16 of 100 patients reached it on placebo, 46 on half the approved dose and 53 on the approved dose |
-| 118 | one more patient | 3.4 (2.7–4.3) have to take half the dose, but 14 (11–19) have to go from half to the full dose |
-| 119 | side effects, cases | the first half of the dose added 9 cases (7–12) per 100 people and the second half 5 (3–6) |
-| 120 | 100 patients, methods | The 68 trials (35 medicines, 32,278 participants in the three groups; Supplementary Table 19) |
-| 121 | side effects, same trials | In the 49 of these trials that also had a goal, the second half of the dose added 1.2 cases (−0.4 to 2.9) |
-| 122 | figure 1b | averages of 68 trials |
-| 123 | running | 181 placebo-controlled trials that test half of their highest dose were running or about to start, with 57,128 planned participants |
-| 124 | running, foretold | half of it should keep 82% of its effect on average |
-| 125 | running, methods | all 6,038 randomized trials of phase 2 or 3 |
-| 126 | running, methods | In 193 of them one dose was 0.42 to 0.58 of the highest. We read these and left out 12 that |
-| 127 | running, methods | clearly worked in 39% of such trials so far, which would be about 70 of the 181 |
-| 128 | running, methods | In samples of 70 past trials the average share at half the dose lay between 77 and 87%, and in samples of 35 between 76 and 89% |
-| 129 | price | half the strength cost 90% (83–97%; 22 medicines) as much as one of the full strength |
-| 130 | price, methods | (43 pairs of 22 medicines) |
-| 131 | people | 75 million people (71–79 million) took one of 29 common medicines |
-| 132 | people, highest | An estimated 26.5 million (24.6–28.3 million) took the highest approved dose of one of them, and 42.4 million (39.8–45.1 million) half of it or less |
-| 133 | people, unknown filled | could not be computed (23% of the pairs of person and medicine) were spread like the known ones, the numbers would be 34.7 and 53.4 million |
-| 134 | abstract, people | an estimated 26.5 million people in the United States took the highest approved dose of one of 29 common medicines |
-| 135 | survey | (204,550 purchases by 12,135 people) we took 26 medicines |
-| 136 | survey, unknown | unknown for 23% of the 7,848 pairs |
-| 137 | steepness | gave a share of 83 to 87% at half the dose |
-| 138 | simulated trials | fell short of the true share at half the dose by 1.2 to 1.7 percentage points |
-| 139 | figure 1 | All 463 comparisons of another dose |
-| 140 | figure 1a | Shares of the benefit (150 trials of 75 medicines) and of the side effects (224 trials) |
-| 141 | pairs | 2,844 trials with 1,045,017 enrolled participants |
-| 142 | read | all 1,005 trials |
-| 143 | removed | loading doses (23 trials), dose groups that differed in more than the dose (29) |
-| 144 | removed | were doubtful (49) |
-| 145 | removed | antibody responses to vaccines (64) |
-| 146 | left | 865 trials with 1,455 comparisons |
-| 147 | both sets | 22,067 trials |
-| 148 | approved, tested | were tested in 476 trials, and the approved dose clearly worked in 311 |
-| 149 | labels | left 215 medicines |
-| 150 | label numbers | apart from 11 that follow |
-| 151 | wrong matches | removed 35 trials |
-| 152 | two or more dose trials | two or more dose trials (355) |
-| 153 | weeks | after a median of 12 weeks |
-| 154 | no limit | without any limit on the weight of single trials (82%) and for the median of the single trials (83%;) |
-| 155 | ceiling | 78% (65–93%) when no group exceeded 60% |
-| 156 | wide range | 84% (80–87%) in trials with a wide range of doses |
-| 157 | all groups reported | 82% (80–84%) in trials that reported every dose group they had registered (590 of 607) |
-| 158 | programs agree | within 0.02 in 99% of 647 shared comparisons |
+| 104 | abstract, already well | In 32 trials of people already well on a medicine, half the dose kept 76% (66–86%) of the benefit |
+| 105 | already well, trials | The register holds 32 trials that asked this |
+| 106 | already well, medicines | one of 22 medicines |
+| 107 | already well, people | (9,396 participants, followed for a median of 40 weeks) |
+| 108 | already well, share | halving the dose kept 76% (66–86%) of the benefit |
+| 109 | already well, label | 79% (71–88%) in the 18 trials whose full dose was the highest on the label |
+| 110 | already well, of 100 | Of 100 people who were well, 61 stayed well on the full dose, 55 on half of it and 26 on placebo (26 trials) |
+| 111 | already well, groups of trials | between 71% and 79% in every group of trials |
+| 112 | already well, long trials | 16 trials that followed people for 40 weeks or longer (76%, 62–88%) |
+| 113 | already well, bimekizumab | bimekizumab (98%) and dexlansoprazole (100%) |
+| 114 | already well, baricitinib | baricitinib in eczema (16%) |
+| 115 | already well, search | (960 trials) |
+| 116 | already well, near-misses | the 38 near-misses |
+| 117 | labels that halve the dose | For four antibodies against skin disease the US label already halves the dose, or allows it, after the first 16 weeks (bimekizumab, lebrikizumab, nemolizumab and tralokinumab) |
+| 118 | passed | the approved dose beat placebo (two-sided *P* < 0.05) in 211 of the 236 that tested both, and half of it did so in 186 of these (88%, 83–92%) and in 131 of the 140 in phase 3 (94%) |
+| 119 | told apart | Only 36 of the 236 (15%, 10–21%) showed the approved dose to be better than half of it, and for 77 of 104 medicines no trial did |
+| 120 | participants needed | takes about 30 times (22–42) as many participants |
+| 121 | abstract, new medicine | half the approved dose is shown to do so for 60 of 96 medicines and to fall short for none |
+| 122 | new medicine | For 96 medicines the approved dose beat placebo. For 60, including semaglutide |
+| 123 | new medicine, others | had half the dose kept 82% of the effect of every medicine, 59 would have been expected to pass in trials of this size, and had it kept exactly half, two. For the other 36 the trials cannot tell, and for a few, such as febuxostat (48%, 37–59%) |
+| 124 | new medicine, against placebo | Half the dose also beat placebo, for 84 of the 96 medicines |
+| 125 | new medicine, stricter | With two-thirds of the effect as the standard, 28 passed and two were shown to keep less |
+| 126 | new medicine, fixed margin | a stricter rule that 26 medicines met |
+| 127 | new medicine, labels | for 60 medicines the trials already show that it is more than half of the effect |
+| 128 | directions read | The main outcomes of the other 165 were read as well |
+| 129 | directions read | 20 more trials were left out on this reading |
+| 130 | 100 patients | In the 68 trials whose main outcome was the number of people who reached a goal |
+| 131 | 100 patients | 16 of 100 patients reached it on placebo, 46 on half the approved dose and 53 on the approved dose |
+| 132 | one more patient | 3.4 (2.7–4.3) have to take half the dose, but 14 (11–19) have to go from half to the full dose |
+| 133 | side effects, cases | the first half of the dose added 9 cases (7–12) per 100 people and the second half 5 (3–6) |
+| 134 | 100 patients, methods | The 68 trials (35 medicines, 32,278 participants in the three groups; Supplementary Table 19) |
+| 135 | side effects, same trials | In the 49 of these trials that also had a goal, the second half of the dose added 1.2 cases (−0.4 to 2.9) |
+| 136 | figure 1b | averages of 68 trials |
+| 137 | running | 181 placebo-controlled trials that test half of their highest dose were running or about to start, with 57,128 planned participants |
+| 138 | running, foretold | half of it should keep 82% of its effect on average |
+| 139 | running, methods | all 6,038 randomized trials of phase 2 or 3 |
+| 140 | running, methods | In 193 of them one dose was 0.42 to 0.58 of the highest. We read these and left out 12 that |
+| 141 | running, methods | clearly worked in 39% of such trials so far, which would be about 70 of the 181 |
+| 142 | running, methods | In samples of 70 past trials the average share at half the dose lay between 77 and 87%, and in samples of 35 between 76 and 89% |
+| 143 | price | half the strength cost 90% (83–97%; 22 medicines) as much as one of the full strength |
+| 144 | price, methods | (43 pairs of 22 medicines) |
+| 145 | people | 75 million people (71–79 million) took one of 29 common medicines |
+| 146 | people, highest | An estimated 26.5 million (24.6–28.3 million) took the highest approved dose of one of them, and 42.4 million (39.8–45.1 million) half of it or less |
+| 147 | people, unknown filled | could not be computed (23% of the pairs of person and medicine) were spread like the known ones, the numbers would be 34.7 and 53.4 million |
+| 148 | abstract, people | an estimated 26.5 million people in the United States took the highest approved dose of one of 29 common medicines |
+| 149 | survey | (204,550 purchases by 12,135 people) we took 26 medicines |
+| 150 | survey, unknown | unknown for 23% of the 7,848 pairs |
+| 151 | steepness | gave a share of 83 to 87% at half the dose |
+| 152 | simulated trials | fell short of the true share at half the dose by 1.2 to 1.7 percentage points |
+| 153 | figure 1 | All 463 comparisons of another dose |
+| 154 | figure 1a | Shares of the benefit (150 trials of 75 medicines) and of the side effects (224 trials) |
+| 155 | pairs | 2,844 trials with 1,045,017 enrolled participants |
+| 156 | read | all 1,005 trials |
+| 157 | removed | loading doses (23 trials), dose groups that differed in more than the dose (29) |
+| 158 | removed | were doubtful (49) |
+| 159 | removed | antibody responses to vaccines (64) |
+| 160 | left | 865 trials with 1,455 comparisons |
+| 161 | both sets | 22,067 trials |
+| 162 | approved, tested | were tested in 476 trials, and the approved dose clearly worked in 311 |
+| 163 | labels | left 215 medicines |
+| 164 | label numbers | apart from 11 that follow |
+| 165 | wrong matches | removed 35 trials |
+| 166 | two or more dose trials | two or more dose trials (355) |
+| 167 | weeks | after a median of 12 weeks |
+| 168 | no limit | without any limit on the weight of single trials (82%) and for the median of the single trials (83%;) |
+| 169 | ceiling | 78% (65–93%) when no group exceeded 60% |
+| 170 | wide range | 84% (80–87%) in trials with a wide range of doses |
+| 171 | all groups reported | 82% (80–84%) in trials that reported every dose group they had registered (590 of 607) |
+| 172 | programs agree | within 0.02 in 99% of 647 shared comparisons |

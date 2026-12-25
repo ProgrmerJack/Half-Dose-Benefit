@@ -5,7 +5,7 @@ One or two whole units at a time, or no more than the full dose needs.
 
 Reads   data/raw/fda/drugsatfda.zip; data/derived/approved_dose.pkl; lib/label_doses.py
 Writes  results/strengths_on_the_market.csv and strengths_summary.csv
-Paper   Main text, Doses in use and limited supplies; Supplementary Note 11; Supplementary Table 4
+Paper   Main text, Doses in use and limited supplies; Supplementary Note 12; Supplementary Table 4
 """
 
 import pathlib

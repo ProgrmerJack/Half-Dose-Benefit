@@ -1,0 +1,71 @@
+nct,medicine,illness,use,k,none,half,full,better,before,label,weeks,values,why
+NCT00055497,adalimumab,Crohn's disease,1,2,OG000,OG001,OG002,1,other,half,52,,
+NCT00321737,dexlansoprazole,erosive oesophagitis,1,0,OG000,OG001,OG002,1,other,half,26,,
+NCT00488631,golimumab,ulcerative colitis,1,0,OG000,OG001,OG002,1,other,full,54,,
+NCT00565409,etanercept,rheumatoid arthritis,1,0,OG002,OG001,OG000,1,full,full,52,,
+NCT00783692,vedolizumab,Crohn's disease,1,2,OG000,OG001,OG002,1,other,half,46,,
+NCT00783718,vedolizumab,ulcerative colitis,1,1,OG000,OG001,OG002,1,other,half,46,,
+NCT00858780,etanercept,rheumatoid arthritis,1,0,OG002,OG001,OG000,1,full,full,48,,
+NCT00992589,rabeprazole,reflux disease in infants,1,0,OG000,OG001,OG002,-1,full,none,5,,
+NCT01316939,vercirnon,Crohn's disease,1,0,OG000,OG001,OG002,1,other,none,52,,
+NCT01393899,tofacitinib,Crohn's disease,1,0,OG000,OG001,OG002,1,other,none,26,,
+NCT01458574,tofacitinib,ulcerative colitis,1,0,OG002,OG000,OG001,1,other,full,52,,
+NCT01521923,certolizumab pegol,rheumatoid arthritis,1,0,OG000,OG001,OG002,1,full,full,52,,
+NCT01592747,memantine,autism,1,0,OG000,OG001,OG002,-1,full,none,12,,
+NCT02065557,adalimumab,ulcerative colitis in children,1,1,OG000,OG001,OG002,1,other,full,44,,
+NCT02346240,certolizumab pegol,psoriasis,1,6,OG006,OG007,OG008,1,full,full,32,,
+NCT02371980,vortioxetine,depression,1,0,OG000,OG002,OG003,-1,other,full,28,,
+NCT02395133,dupilumab,atopic dermatitis,1,0,OG000,OG002,OG003,-1,full,full,36,,
+NCT02505542,certolizumab pegol,axial spondyloarthritis,1,0,OG000,OG002,OG001,1,full,full,48,,
+NCT02819635,upadacitinib,ulcerative colitis,1,2,OG000,OG001,OG002,1,other,full,52,,
+NCT02875834,zirconium cyclosilicate,high potassium,1,0,OG003,OG001,OG002,-1,other,none,4,groups,differences in the record are ratios: values of the groups used
+NCT03131648,tralokinumab,atopic dermatitis,1,5,OG002,OG001,OG000,1,full,full,36,,
+NCT03160885,tralokinumab,atopic dermatitis,1,5,OG002,OG001,OG000,1,full,full,36,,
+NCT03253796,golimumab,axial spondyloarthritis,1,0,OG002,OG001,OG000,1,full,full,52,,
+NCT03334435,baricitinib,atopic dermatitis,1,24,OG002,OG001,OG000,1,full,none,52,,
+NCT03410992,bimekizumab,psoriasis,1,9,OG000,OG001,OG002,1,full,full,40,,
+NCT03482011,mirikizumab,psoriasis,1,8,OG000,OG001,OG002,1,other,none,36,,
+NCT03528681,zirconium cyclosilicate,high potassium,1,0,OG003,OG001,OG002,-1,other,none,4,groups,differences in the record are ratios: values of the groups used
+NCT03573297,cariprazine,bipolar disorder,1,0,OG000,OG001,OG002,-1,full,none,39,,
+NCT03627767,abrocitinib,atopic dermatitis,1,0,OG000,OG001,OG002,-1,full,full,40,,
+NCT03661983,aripiprazole,Tourette's disorder,1,0,OG002,OG001,OG000,-1,full,none,12,,
+NCT04146363,lebrikizumab,atopic dermatitis,1,26,OG000,OG001,OG002,1,full,full,36,,
+NCT04178967,lebrikizumab,atopic dermatitis,1,26,OG000,OG001,OG002,1,full,full,36,,
+NCT00255151,dexlansoprazole,erosive oesophagitis,0,,,,,,,,,,no dose near half: two thirds of the highest
+NCT00255164,dexlansoprazole,erosive oesophagitis,0,,,,,,,,,,no dose near half: two thirds of the highest
+NCT00267969,ustekinumab,psoriasis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT01186744,tofacitinib,psoriasis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT01225731,tildrakizumab,psoriasis,0,,,,,,,,,,no group of people who had done well on the medicine stopped it
+NCT01259492,methylphenidate,attention deficit,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT01369355,ustekinumab,Crohn's disease,0,,,,,,,,,,no dose near half: two thirds of the highest
+NCT01467713,ramelteon,bipolar disorder,0,,,,,,,,,,people had not taken the medicine before
+NCT01474512,ixekizumab,psoriasis,0,,,,,,,,,,no dose near half: a third of the highest
+NCT01490632,baricitinib,psoriasis,0,,,,,,,,,,no group stayed on the full dose
+NCT01597245,ixekizumab,psoriasis,0,,,,,,,,,,no dose near half: a third of the highest
+NCT01708590,brodalumab,psoriasis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT01708603,brodalumab,psoriasis,0,,,,,,,,,,no group of people who had done well on the medicine stopped it
+NCT01708629,brodalumab,psoriasis,0,,,,,,,,,,no group of people who had done well on the medicine stopped it
+NCT02088073,zirconium cyclosilicate,high potassium,0,,,,,,,,,,no dose near half: a third and two thirds of the highest
+NCT02407236,ustekinumab,ulcerative colitis,0,,,,,,,,,,no dose near half: two thirds of the highest
+NCT02589665,mirikizumab,ulcerative colitis,0,,,,,,,,,,no group of people who had done well on the medicine stopped it
+NCT02914522,filgotinib,ulcerative colitis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT02914561,filgotinib,Crohn's disease,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT02925117,upadacitinib,atopic dermatitis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT02951988,rapastinel,depression,0,,,,,,,,,,"median times only, no size of the effect"
+NCT03129100,ixekizumab,axial spondyloarthritis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT03290781,ontamalimab,ulcerative colitis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT03341962,vidofludimus,ulcerative colitis,0,,,,,,,,,,no dose near half: a third of the highest
+NCT03526861,tralokinumab,atopic dermatitis in adolescents,0,,,,,,,,,,no group of people who had done well on the medicine stopped it
+NCT03535194,mirikizumab,psoriasis,0,,,,,,,,,,no group of people who had done well on the medicine stopped it
+NCT03593213,cariprazine,schizophrenia,0,,,,,,,,,,no dose near half: two thirds of the highest
+NCT03614156,rapastinel,depression,0,,,,,,,,,,interval between lower doses set by the course of the illness
+NCT03725202,upadacitinib,giant cell arteritis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT03758443,izencitinib,ulcerative colitis,0,,,,,,,,,,no dose near half: a tenth and two fifths of the highest
+NCT03985943,nemolizumab,atopic dermatitis,0,,,,,,,,,,results after the second randomization not in the register
+NCT03989349,nemolizumab,atopic dermatitis,0,,,,,,,,,,results after the second randomization not in the register
+NCT04033445,guselkumab,ulcerative colitis,0,,,,,,,,,,no dose near half: a quarter of the highest
+NCT04173273,etrasimod,Crohn's disease,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT04179175,secukinumab,hidradenitis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT04760314,lebrikizumab,atopic dermatitis,0,,,,,,,,,,no group of people who had done well on the medicine stopped it
+NCT05131477,amlitelimab,atopic dermatitis,0,,,,,,,,,,each group stayed on its own dose or stopped; none went down
+NCT05704738,rocatinlimab,atopic dermatitis in adolescents,0,,,,,,,,,,no group of people who had done well on the medicine stopped it

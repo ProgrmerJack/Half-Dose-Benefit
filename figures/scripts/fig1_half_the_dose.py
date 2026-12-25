@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
-from style import AQUA, BLUE, GREY, GRID, INK, ORANGE, SOFT, averages, pct, save, title
+from style import AQUA, BLUE, GRID, INK, ORANGE, SOFT, averages, hundred, pct, save, title
 from paths import DERIVED, RESULTS
 import share_kept
 
@@ -28,18 +28,8 @@ if __name__ == "__main__":
     hx, px, ax, bx = fig.add_subplot(g1[0]), fig.add_subplot(g1[1]), fig.add_subplot(g2[0]), fig.add_subplot(g2[1])
     m = pd.read_csv(RESULTS / "of_100_patients.csv").set_index("group").loc["goal, all trials"]
     n0, nh, nf = [int(round(m[k])) for k in ("placebo", "half", "full")]
-    X, Y = np.meshgrid(np.arange(10), np.arange(10))
-    X, Y = X.ravel(), Y.ravel()
-    NAVY = "#0b3d7a"
     for i, (v, t) in enumerate(((n0, "placebo"), (nh, "half the dose"), (nf, "approved dose"))):
-        k = np.arange(100)
-        c = np.where(k < n0, GREY, np.where(k < min(v, nh), BLUE, NAVY))
-        on = k < v
-        x0 = i * 14.2
-        px.scatter(X[~on] + x0, Y[~on], s=17, color="#e6e6e6", lw=0)
-        px.scatter(X[on] + x0, Y[on], s=17, color=c[on], lw=0)
-        px.text(x0 + 4.5, -3.9, f"{v}", ha="center", va="center", fontsize=17, fontweight="bold")
-        px.text(x0 + 4.5, -1.9, t, ha="center", va="center", fontsize=10, color=SOFT)
+        hundred(px, i * 14.2, v, (n0, nh), t)
     px.set_xlim(-0.8, 38.4)
     px.set_ylim(9.7, -5)
     px.axis("off")

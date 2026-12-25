@@ -13,7 +13,7 @@ import share_kept
 
 matplotlib.use("Agg")
 INK, SOFT, GRID = "#191919", "#5f5f5f", "#e4e4e4"
-BLUE, ORANGE, AQUA, GREY = "#257de0", "#f47230", "#00b894", "#6d6d6d"
+BLUE, ORANGE, AQUA, GREY, NAVY = "#257de0", "#f47230", "#00b894", "#6d6d6d", "#0b3d7a"
 plt.rcParams.update(
     {
         "font.family": "DejaVu Sans",
@@ -53,6 +53,18 @@ def save(fig, n):
     fig.savefig(FIGURES / f"{n}.png", dpi=300, bbox_inches="tight", facecolor="white")
     fig.savefig(FIGURES / f"{n}.pdf", metadata={"CreationDate": None}, bbox_inches="tight", facecolor="white")
     plt.close(fig)
+
+
+def hundred(ax, x0, v, steps, label, size=10):
+    """100 dots for 100 people, v of them filled: grey up to the first step, blue up to the second, dark blue beyond"""
+    X, Y = (q.ravel() for q in np.meshgrid(np.arange(10), np.arange(10)))
+    k = np.arange(100)
+    on = k < v
+    c = np.where(k < steps[0], GREY, np.where(k < min(v, steps[1]), BLUE, NAVY))
+    ax.scatter(X[~on] + x0, Y[~on], s=17, color="#e6e6e6", lw=0)
+    ax.scatter(X[on] + x0, Y[on], s=17, color=c[on], lw=0)
+    ax.text(x0 + 4.5, -3.9, f"{v}", ha="center", va="center", fontsize=17, fontweight="bold")
+    ax.text(x0 + 4.5, -1.9, label, ha="center", va="center", fontsize=size, color=SOFT)
 
 
 def pct(ax, t, axis="y"):

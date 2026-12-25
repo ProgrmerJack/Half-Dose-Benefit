@@ -24,6 +24,7 @@
 | `direction.csv` | main outcome of the 185 trials whose approved dose does not clearly work: `better` is 1 if more of it is good, −1 if less is good, 0 if it is no benefit or was misread |
 | `cancer.jsonl` | 168 candidate trials in cancer: `use`, kept; `k`, number of the outcome in the record, counted from 0; `cls`, classes that count as a response; `kind`, medicine alone or added to other treatment; `drop` and `dose`, groups left out and doses corrected; `why`, reason for leaving out |
 | `cancer_time.jsonl` | 43 further cancer trials that report median times: the same columns |
+| `already_well.csv` | 32 trials of people who were already well on a medicine and were then randomized to its full dose, to half of it or to placebo: `k`, number of the outcome in the record; `none`, `half`, `full`, the groups; `better`, 1 if more of the outcome is good, −1 if less is; `before`, `full` if people had taken the full dose until then; `label`, which group took the highest dose of the US label; `weeks` to the outcome; `values`, `groups` where the differences in the record are ratios. The 38 near-misses follow with `use` 0 and the reason in `why` |
 | `sheets/trials_*.jsonl`, `sheets/labels_*.jsonl` | the sheets that were read, with the words of the groups, the doses and the effects |
 
 What was read in the labels is in `lib/label_doses.py`.

@@ -31,7 +31,7 @@ run pipeline/02_benefit fields_of_medicine curve_of_each_medicine patients_who_r
 run pipeline/03_harm side_effects_by_name people_with_events deaths_and_serious_events
 run pipeline/03_harm benefit_against_harm                                             # needs side_effects_by_name
 
-run pipeline/04_tests_of_the_rule second_program checks trials_after_approval forecast trials_still_running who_bears_the_loss
+run pipeline/04_tests_of_the_rule second_program checks trials_after_approval forecast trials_still_running who_bears_the_loss already_well
 
 run pipeline/05_consequences half_as_a_new_medicine doses_people_take strengths_on_the_market
 

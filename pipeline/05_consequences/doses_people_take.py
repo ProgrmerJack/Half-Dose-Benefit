@@ -2,8 +2,8 @@
 
 Reads   data/raw/household_survey/h254adta.zip (see pipeline/00_fetch_inputs/household_survey.py); data/raw/labels/
 Writes  results/doses_people_take.csv, doses_people_take_by_medicine.csv, prices.csv and price_pairs.csv
-Paper   Abstract; Main text, Doses in use and limited supplies; Fig. 6c; Extended Data Table 7; Supplementary Note 11; Supplementary
-        Tables 3, 25 and 37
+Paper   Abstract; Main text, Doses in use and limited supplies; Fig. 6c; Extended Data Table 7; Supplementary Note 12; Supplementary
+        Tables 3, 25 and 39
 """
 
 import gzip

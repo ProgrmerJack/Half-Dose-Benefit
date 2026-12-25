@@ -5,9 +5,11 @@ Writes  docs/FINDINGS.md (the statements) and results/extended_data_tables.md
 Paper   all sections; Extended Data Tables 1 to 7
 """
 
+import gzip
 import json
 import pathlib
 import platform
+import re
 import sys
 
 import numpy as np
@@ -15,7 +17,7 @@ import pandas as pd
 import scipy
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
-from paths import DERIVED, DOCS, READINGS, RESULTS
+from paths import DERIVED, DOCS, LABELS, READINGS, RESULTS
 import approved
 import direct_comparison
 import dose_curves
@@ -463,6 +465,47 @@ add(
 add("goals, difference", f"(difference {p0(g1['diff'])} points, {p0(g1.diff_lo)}–{p0(g1.diff_hi)}")
 add("goals, legend", f"(half the dose, {int(g1.trials)} trials; a third or less, {int(g2.trials)} trials)")
 add("goals, shifted", f"the hardest goal would keep {p0(g1.shifted)}% at half the dose")
+# ---- people who are already well
+WL = pd.read_csv(RESULTS / "already_well.csv").set_index("group")
+WT = pd.read_csv(RESULTS / "already_well_trials.csv").set_index("medicine")
+w1, w2, w3 = (WL.loc[k] for k in ("all trials", "full dose is the highest on the label", "40 weeks or longer"))
+cw = lambda r: f"{p0(r.share)}% ({p0(r.lo)}–{p0(r.hi)}%)"
+kept = lambda m: p0(WT.eh[m] / WT.ef[m])
+WS = WL[WL.people.notna()].share  # all trials and every group of them
+add(
+    "abstract, already well", f"In {int(w1.trials)} trials of people already well on a medicine, half the dose kept {cw(w1)} of the benefit"
+)
+add("already well, trials", f"The register holds {int(w1.trials)} trials that asked this")
+add("already well, medicines", f"one of {int(w1.medicines)} medicines")
+add("already well, people", f"({int(w1.people):,} participants, followed for a median of {w1.weeks:.0f} weeks)")
+add("already well, share", f"halving the dose kept {cw(w1)} of the benefit")
+add("already well, label", f"{cw(w2)} in the {int(w2.trials)} trials whose full dose was the highest on the label")
+add(
+    "already well, of 100",
+    f"Of 100 people who were well, {w1.full:.0f} stayed well on the full dose, {w1.half:.0f} on half of it and {w1.without:.0f} on placebo ({int(w1.counted)} trials",
+)
+add("already well, groups of trials", f"between {p0(WS.min())}% and {p0(WS.max())}% in every group of trials")
+add(
+    "already well, long trials",
+    f"{int(w3.trials)} trials that followed people for 40 weeks or longer ({p0(w3.share)}%, {p0(w3.lo)}–{p0(w3.hi)}%)",
+)
+add("already well, bimekizumab", f"bimekizumab ({kept('bimekizumab')}%) and dexlansoprazole ({kept('dexlansoprazole')}%)")
+add("already well, baricitinib", f"baricitinib in eczema ({kept('baricitinib')}%)")
+add("already well, search", f"({WL.trials['found by the search of words']:.0f} trials)")
+add("already well, near-misses", f"the {WL.trials['near-misses, left out with a reason']:.0f} near-misses")
+HALVED = {  # words of the US label that halve the dose, or allow it, after the first 16 weeks
+    "bimekizumab": r"Weeks 0, 4, 8, 12, and 16, then every 8 weeks thereafter",
+    "lebrikizumab": r"every 2 weeks until Week 16 or later, when adequate clinical response is achieved\. The maintenance dose of EBGLYSS is 250 mg every 4 weeks",
+    "nemolizumab": r"After 16 weeks of treatment, for patients who achieve clear or almost clear skin, a dosage of 30 mg every 8 weeks is recommended",
+    "tralokinumab": r"300 mg every 4 weeks may be considered for adult patients below 100 kg who achieve clear or almost clear skin after 16 weeks",
+}
+label = lambda m: " ".join(json.dumps(json.load(gzip.open(LABELS / f"{m}.json.gz", "rt"))).split())
+found = [m for m, words in HALVED.items() if re.search(words, label(m))]
+add(
+    "labels that halve the dose",
+    f"For {({4: 'four'}).get(len(found), len(found))} antibodies against skin disease the US label already halves the dose, or allows it, after the first 16 weeks ({', '.join(found[:-1])} and {found[-1]})",
+)
+
 # ---- tests passed
 WP = pd.read_csv(RESULTS / "tests_passed.csv")
 w6 = WP.drop_duplicates("what").set_index("what")
@@ -498,7 +541,7 @@ WORD = {2: "two"}
 ok, no = n_("keeps more than 50 %"), n_("keeps less than 50 %")
 wk = n_("approved dose beats placebo")
 assert no == 0 and NM.loc[["semaglutide", "secukinumab", "dapagliflozin", "rosuvastatin"]].passes.all()
-add("abstract, new medicine", f"passes this test on existing trials for {ok} of {wk} medicines and is shown to fall short for none")
+add("abstract, new medicine", f"half the approved dose is shown to do so for {ok} of {wk} medicines and to fall short for none")
 add("new medicine", f"For {wk} medicines the approved dose beat placebo. For {ok}, including semaglutide")
 add(
     "new medicine, others",

@@ -50,10 +50,12 @@ manifest:
     comment: Deaths against placebo (Fig. 4c, Extended Data Table 5)
   - file: results/extra_spread.csv
     comment: Does the loss fall on a few patients? (Extended Data Table 6)
+  - file: results/already_well.csv
+    comment: People already well on a medicine who halve the dose (Fig. 5c, Supplementary Table 35)
   - file: results/easy_and_hard_goals.csv
     comment: Easiest and hardest goal of a scale (Fig. 5b, Supplementary Table 24)
   - file: results/doses_people_take.csv
-    comment: Doses in use in the United States, 2024 (Fig. 6c, Supplementary Table 37)
+    comment: Doses in use in the United States, 2024 (Fig. 6c, Supplementary Table 39)
   - file: results/prices.csv
     comment: Price of half the strength (Supplementary Table 3)
   - file: results/strengths_on_the_market.csv

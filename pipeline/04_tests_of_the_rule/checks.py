@@ -7,7 +7,7 @@ answer, curves of other steepness, benefit against side effects in the same tria
 Reads   data/derived/highest_dose.pkl, approved_dose.pkl, approved_dose_side_effects.pkl, side_effects.pkl, comparisons.pkl, effects.pkl
         and medicines.pkl; data/raw/register/
 Writes  results/checks.csv, conventional_meta_analysis.csv, simulated_trials.csv, steepness_of_curves.csv and unreported_dose_groups.csv
-Paper   Methods, Checks; Extended Data Table 1; Supplementary Note 1; Supplementary Tables 20 and 36
+Paper   Methods, Checks; Extended Data Table 1; Supplementary Note 1; Supplementary Tables 20 and 38
 """
 
 import gzip

@@ -7,9 +7,9 @@ authors:
     given-names: Abduxoliq
     affiliation: Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan
     orcid: https://orcid.org/0009-0003-5482-5526
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-25
-doi: 10.5281/zenodo.25629680
+doi: 10.5281/zenodo.25635102
 repository-code: https://github.com/ProgrmerJack/Half-Dose-Benefit
 # licences: see README.md; the code is under MIT, the data under the terms listed in data/README.md
 keywords:

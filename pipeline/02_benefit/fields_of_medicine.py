@@ -4,7 +4,7 @@ Fields with fewer than ten trials count under Other. The spread between fields b
 
 Reads   data/derived/highest_dose.pkl, trials.pkl, effects.pkl and medicines.pkl
 Writes  results/fields.csv, subgroups.csv, curves_by_field.csv and weeks_to_main_outcome.txt (quartiles)
-Paper   Main text, One pattern, with a limit in cancer; Fig. 3a; Extended Data Table 3; Supplementary Note 10; Supplementary Tables 21 and 35
+Paper   Main text, One pattern, with a limit in cancer; Fig. 3a; Extended Data Table 3; Supplementary Note 11; Supplementary Tables 21 and 37
 """
 
 import pathlib
