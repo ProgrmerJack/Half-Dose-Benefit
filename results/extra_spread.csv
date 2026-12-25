@@ -1,0 +1,21 @@
+group,measure,lo,hi,trials,differ
+all lower doses,0.0290,-0.0736,0.1617,281.0000,
+half the dose,0.0207,-0.2400,0.2503,166.0000,
+primary outcomes only,0.0416,-0.1564,0.2383,156.0000,
+main outcome felt,0.1387,-0.2107,0.4793,148.0000,
+main outcome measured,0.0166,-0.1337,0.1627,133.0000,
+groups of 50 or more,0.0117,-0.2822,0.3041,176.0000,
+"all trials, read or not",0.0126,-0.0158,0.0660,497.0000,
+spreads within a factor of two,0.0600,-0.0744,0.2163,266.0000,
+all lower doses: a few lose everything,0.9174,,,,0.0000
+all lower doses: a few lose everything,0.8559,,,,0.5000
+all lower doses: one in three loses half,0.1962,,,,0.0000
+all lower doses: everyone loses a little,-0.0027,,,,0.0000
+all lower doses: everyone loses a little,-0.2140,,,,0.5000
+"all lower doses: everyone loses a little, scale with a floor",0.2518,,,,0.0000
+main outcome felt: a few lose everything,0.8997,,,,0.0000
+main outcome felt: a few lose everything,0.8568,,,,0.5000
+main outcome felt: one in three loses half,0.2099,,,,0.0000
+main outcome felt: everyone loses a little,-0.0018,,,,0.0000
+main outcome felt: everyone loses a little,-0.2025,,,,0.5000
+"main outcome felt: everyone loses a little, scale with a floor",0.2543,,,,0.0000

@@ -1,0 +1,25 @@
+what,kind,dose,ratio,lo,hi,trials,people
+progression,all,half,0.8979,0.7809,1.0021,30,5681
+progression,all,half or less,0.9063,0.8166,0.9789,42,8532
+progression,all,0.6 to 0.9,0.8877,0.8379,0.9655,30,6570
+progression,all,all lower doses,0.8996,0.8464,0.9532,70,14991
+progression,alone,half,0.9105,0.7902,1.0650,17,2719
+progression,alone,half or less,0.9207,0.8289,1.0017,26,5050
+progression,alone,0.6 to 0.9,0.8786,0.8255,0.9846,20,4742
+progression,alone,all lower doses,0.8980,0.8462,0.9600,45,9763
+progression,add-on,half,0.8866,0.6636,1.0381,13,2962
+progression,add-on,half or less,0.8855,0.6916,1.0143,16,3482
+progression,add-on,0.6 to 0.9,0.9114,0.8048,1.0541,10,1828
+progression,add-on,all lower doses,0.9025,0.7747,0.9990,25,5228
+survival,all,half,0.9570,0.8946,1.0435,19,3956
+survival,all,half or less,0.9053,0.8489,0.9802,28,6545
+survival,all,0.6 to 0.9,0.9609,0.9254,1.0090,18,5060
+survival,all,all lower doses,0.9320,0.8907,0.9772,44,11500
+survival,alone,half,0.9387,0.8441,1.0572,9,1628
+survival,alone,half or less,0.8594,0.7929,0.9445,16,3746
+survival,alone,0.6 to 0.9,0.9587,0.9117,1.0298,12,3406
+survival,alone,all lower doses,0.9053,0.8534,0.9605,27,7129
+survival,add-on,half,0.9699,0.8813,1.1128,10,2328
+survival,add-on,half or less,0.9718,0.8954,1.0858,12,2799
+survival,add-on,0.6 to 0.9,,,,6,0
+survival,add-on,all lower doses,0.9790,0.9285,1.0498,17,4371

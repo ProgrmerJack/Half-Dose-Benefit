@@ -1,0 +1,1 @@
+Numbers behind the paper, written by the pipeline: one or more tables per script, `extended_data_tables.md`, and `supplementary_tables.xlsx` (Supplementary Tables 1 to 19). The header of each script names its files. A rerun writes the same files again, byte for byte.

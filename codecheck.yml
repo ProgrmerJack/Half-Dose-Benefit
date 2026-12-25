@@ -1,0 +1,79 @@
+# Manifest for an independent code check (CODECHECK-style; https://codecheck.org.uk).
+# A checker runs `./run_pipeline.sh` (see README) and compares these outputs.
+version: https://codecheck.org.uk/spec/config/1.0/
+paper:
+  title: Half the approved dose of medicines keeps four-fifths of their benefit
+  authors:
+    - name: Abduxoliq Ashuraliyev
+      ORCID: 0009-0003-5482-5526
+  reference: (to be added on publication)
+manifest:
+  - file: docs/FINDINGS.md
+    comment: Every number reported in the text
+  - file: results/extended_data_tables.md
+    comment: Extended Data Tables 1 to 7
+  - file: results/supplementary_tables.xlsx
+    comment: Supplementary Tables 1 to 19
+  - file: results/checks.csv
+    comment: Checks of the main result (Extended Data Table 1)
+  - file: results/conventional_meta_analysis.csv
+    comment: The main result by a random-effects meta-analysis (Extended Data Table 1)
+  - file: results/fields.csv
+    comment: Share kept at half the dose by field of medicine (Fig. 3a)
+  - file: results/subgroups.csv
+    comment: Share kept in different kinds of trials and medicines (Extended Data Table 3)
+  - file: results/medicines.csv
+    comment: Curves of 133 medicines (Fig. 3b, Supplementary Table 10)
+  - file: results/half_as_a_new_medicine.csv
+    comment: Half the dose tested as a new medicine, 104 medicines (Fig. 2a, Supplementary Table 2)
+  - file: results/half_as_a_new_medicine_standards.csv
+    comment: The same by other standards (Supplementary Table 31)
+  - file: results/tests_passed.csv
+    comment: What single trials can see (Fig. 2b)
+  - file: results/of_100_patients.csv
+    comment: Patients who reach the goal of treatment (Fig. 1b, Supplementary Table 28)
+  - file: results/forecast.csv
+    comment: The forecast of later trials (Fig. 1d, Supplementary Table 30)
+  - file: results/trials_still_running.csv
+    comment: Forecast for 181 trials without results (Supplementary Table 1)
+  - file: results/early_and_late.csv
+    comment: The same benefit early and late in a trial (Supplementary Table 29)
+  - file: results/cancer_responses.csv
+    comment: Responses in cancer (Extended Data Table 4, Supplementary Table 32)
+  - file: results/cancer_times.csv
+    comment: Time without progression and survival in cancer (Fig. 4d, Extended Data Table 4, Supplementary Table 32)
+  - file: results/side_effects_by_name.csv
+    comment: Extra cases of single side effects (Extended Data Fig. 2, Supplementary Table 22)
+  - file: results/deaths_and_serious_events.csv
+    comment: Deaths and serious adverse events, lower against higher dose (Fig. 4a and b, Extended Data Table 5, Supplementary Table 34)
+  - file: results/deaths_against_placebo.csv
+    comment: Deaths against placebo (Fig. 4c, Extended Data Table 5)
+  - file: results/extra_spread.csv
+    comment: Does the loss fall on a few patients? (Extended Data Table 6)
+  - file: results/easy_and_hard_goals.csv
+    comment: Easiest and hardest goal of a scale (Fig. 5b, Supplementary Table 24)
+  - file: results/doses_people_take.csv
+    comment: Doses in use in the United States, 2024 (Fig. 6c, Supplementary Table 37)
+  - file: results/prices.csv
+    comment: Price of half the strength (Supplementary Table 3)
+  - file: results/strengths_on_the_market.csv
+    comment: Tablets that give half or a quarter of the dose (Supplementary Table 4)
+  - file: figures/output/fig1_half_the_dose.png
+    comment: Fig. 1
+  - file: figures/output/fig2_as_a_new_medicine.png
+    comment: Fig. 2
+  - file: figures/output/fig3_fields_and_medicines.png
+    comment: Fig. 3
+  - file: figures/output/fig4_deaths_and_serious_events.png
+    comment: Fig. 4
+  - file: figures/output/fig5_who_bears_the_loss.png
+    comment: Fig. 5
+  - file: figures/output/fig6_curves_supply_and_use.png
+    comment: Fig. 6
+  - file: figures/output/ed_fig1_flow_of_trials.png
+    comment: Extended Data Fig. 1
+  - file: figures/output/ed_fig2_side_effects.png
+    comment: Extended Data Fig. 2
+  - file: figures/output/ed_fig3_leaving_the_trial.png
+    comment: Extended Data Fig. 3
+codechecker: (open)

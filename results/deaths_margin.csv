@@ -1,0 +1,9 @@
+what,value,est,lo,hi
+death,"difference per 1,000 people",-0.132907,-1.067986,0.827077
+death,"risk per 1,000 people on the higher dose",25.712648,,
+death,"p, increase of 5 % or more",0.002150,,
+death,"p, increase of 10 % or more",0.000000,,
+serious event,"difference per 1,000 people",-2.322709,-3.616866,-1.056104
+serious event,"risk per 1,000 people on the higher dose",101.527562,,
+serious event,"p, increase of 5 % or more",0.000000,,
+serious event,"p, increase of 10 % or more",0.000000,,

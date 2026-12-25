@@ -1,0 +1,5 @@
+trials_of,dose,ratio,lo,hi,trials,deaths,deaths_placebo
+all trials,highest dose,0.9535,0.8851,1.0090,1388,2065,2450
+all trials,lower doses,0.9427,0.8669,0.9914,1388,2289,2450
+over a year,highest dose,0.9152,0.8172,1.0046,290,1016,1424
+over a year,lower doses,0.9240,0.8207,0.9955,290,1165,1424

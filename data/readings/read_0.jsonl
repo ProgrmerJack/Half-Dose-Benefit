@@ -1,0 +1,252 @@
+{"nct": "NCT00043186", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "3 months read as 84 days, 6 months as 182; about 8% off"}
+{"nct": "NCT00100048", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00110461", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00121667", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00150618", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00165776", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": "positive change presumably means fall in TWSTRS score; sign convention not stated"}
+{"nct": "NCT00174967", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00234104", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00251745", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00264147", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00280384", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": ""}
+{"nct": "NCT00286455", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00291187", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": ""}
+{"nct": "NCT00299546", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00309608", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00321737", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00348673", "dose_ok": true, "right_doses": null, "fair": false, "kind": "measured", "benefit": true, "note": "Stage 1 suspension, stage 2 tablets; placebo pooled over both stages"}
+{"nct": "NCT00358826", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00372957", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "mean percent inhibition treated as risk difference, so standard error wrong"}
+{"nct": "NCT00392678", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00406419", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00424476", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00441090", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00464568", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": null, "note": "gene expression after single dose; wished direction not stated"}
+{"nct": "NCT00474175", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00477490", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00483704", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00488631", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00495677", "dose_ok": true, "right_doses": null, "fair": false, "kind": "measured", "benefit": true, "note": "placebo described for Stage 1 only; 40, 300, 400 mg given in Stage 2"}
+{"nct": "NCT00515437", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00528372", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00537082", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00543855", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00550862", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "10 mg group left out although comparable"}
+{"nct": "NCT00561821", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00570778", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00590577", "dose_ok": false, "right_doses": [225, 450, 600], "fair": true, "kind": "felt", "benefit": true, "note": "all groups first got 150 mg on Day 1; totals 225, 450, 600 mg"}
+{"nct": "NCT00603291", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00603902", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00608985", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00620113", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00631007", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00642707", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00660179", "dose_ok": true, "right_doses": null, "fair": true, "kind": "event", "benefit": true, "note": ""}
+{"nct": "NCT00669617", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00676403", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00686231", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": "placebo was on the other wrist of the same person"}
+{"nct": "NCT00696241", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00704184", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00718081", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": "groups have no description; tablets probably taken as needed"}
+{"nct": "NCT00725985", "dose_ok": true, "right_doses": null, "fair": true, "kind": "event", "benefit": true, "note": ""}
+{"nct": "NCT00733902", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00736879", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00755755", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00765882", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00774397", "dose_ok": true, "right_doses": null, "fair": false, "kind": "measured", "benefit": true, "note": "outcome only for those stopping at week 24; follow-on treatment differs between dose groups"}
+{"nct": "NCT00788710", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00791479", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00793624", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00800176", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00809848", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00824382", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00847613", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00853112", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00857857", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": ""}
+{"nct": "NCT00876187", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00880919", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": "standard errors look far too small for about 30 patients per group"}
+{"nct": "NCT00888355", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00897949", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": null, "note": "sign odd: relief lower than placebo; probably counts of patients without relief"}
+{"nct": "NCT00915356", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "dose group 1 left out"}
+{"nct": "NCT00952419", "dose_ok": true, "right_doses": null, "fair": true, "kind": "antibody", "benefit": true, "note": ""}
+{"nct": "NCT00955513", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00958438", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT00972244", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT00985621", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01001104", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01009086", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01023581", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01038687", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01047540", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "dose read from Day 1 loading dose; ratios 1:5:15 still correct"}
+{"nct": "NCT01064687", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01074008", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01077362", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01092780", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01098110", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01106625", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01140906", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01170962", "dose_ok": true, "right_doses": null, "fair": false, "kind": "measured", "benefit": true, "note": "dose groups are prior null responders, placebo group is prior partial responders"}
+{"nct": "NCT01186770", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01193101", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "400 mg group left out"}
+{"nct": "NCT01210001", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01217892", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "10 mg once daily group has no dose or effect in the sheet"}
+{"nct": "NCT01229228", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01239511", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": false, "note": "highest dose shortened exercise time against placebo, as signed"}
+{"nct": "NCT01256684", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01262638", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01272232", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01288443", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01294423", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01305577", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01307423", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01316341", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01338870", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01350141", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01358578", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01372410", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01381094", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01391299", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01425801", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01437787", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01456195", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01469065", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": null, "note": "effect is log of ratio in percent; subtract 4.605, then glucose falls (benefit)"}
+{"nct": "NCT01483599", "dose_ok": false, "right_doses": [10, 30, 100, 200, 400], "fair": true, "kind": "felt", "benefit": true, "note": "every group got two injections before week 16; later intervals do not count yet"}
+{"nct": "NCT01495585", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01521494", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01543685", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01555983", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01590810", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": "healthy volunteers, single doses"}
+{"nct": "NCT01607411", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": "enamel specimens worn in the mouth, not patients' own caries"}
+{"nct": "NCT01636687", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01649297", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01674621", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01706536", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01709578", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01729754", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01746940", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01772134", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01797081", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01809262", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01846442", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01877668", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01890967", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01900704", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT01923181", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01949051", "dose_ok": false, "right_doses": [200, 400], "fair": true, "kind": "challenge", "benefit": true, "note": "spray count gives 200 µg per administration, so 400 µg is the daily total"}
+{"nct": "NCT01969747", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT01986010", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": false, "note": "outcome is injection-site side effects of a vaccine"}
+{"nct": "NCT01989468", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02010775", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02025556", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02040792", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02059434", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02098395", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02109562", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02128490", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02147158", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02164422", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": "laboratory drinking session after stress"}
+{"nct": "NCT02203916", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02260180", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02275065", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02287584", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02305849", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02325219", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02332824", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02348593", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02350309", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": false, "note": "next-day sleepiness, a safety measure; shorter latency is unwanted"}
+{"nct": "NCT02390050", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02414958", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02439320", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02461589", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02504580", "dose_ok": true, "right_doses": null, "fair": false, "kind": "felt", "benefit": true, "note": "injection and instillation mixed differently between dose groups; 300 mg by instillation only"}
+{"nct": "NCT02516605", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": null, "note": "values are ratios to placebo (below 1 is better), not differences"}
+{"nct": "NCT02561195", "dose_ok": true, "right_doses": null, "fair": true, "kind": "antibody", "benefit": true, "note": ""}
+{"nct": "NCT02573155", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02584257", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": "methacholine provocation test"}
+{"nct": "NCT02597049", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02604407", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02614196", "dose_ok": false, "right_doses": [140, 240], "fair": true, "kind": "felt", "benefit": true, "note": "120 mg group had 240 mg first dose; monthly means 140 and 240"}
+{"nct": "NCT02634788", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02666846", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": "UV-irradiated skin of volunteers"}
+{"nct": "NCT02706847", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02730169", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02762929", "dose_ok": true, "right_doses": null, "fair": false, "kind": "felt", "benefit": true, "note": "30 and 200 mg injected; 60 and 120 mg pool injection and instillation"}
+{"nct": "NCT02783729", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02819635", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02868229", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02891226", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT02925117", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02963506", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT02974153", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03000075", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03018028", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03034967", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": false, "note": "symptoms worse on drug than placebo; 5 mg group has no effect in sheet"}
+{"nct": "NCT03054350", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03070782", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03105128", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03131687", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "Bayesian estimates; standard errors look far too small"}
+{"nct": "NCT03162796", "dose_ok": false, "right_doses": [400, 600], "fair": true, "kind": "felt", "benefit": true, "note": "up to week 24: four injections (weeks 0,4,12,20) against six"}
+{"nct": "NCT03191864", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": null, "note": "sign odd: fewer responders than placebo; probably counts of non-responders"}
+{"nct": "NCT03245008", "dose_ok": true, "right_doses": null, "fair": false, "kind": "felt", "benefit": true, "note": "placebo pools patients from before the amendment; concurrent placebo group exists but unused"}
+{"nct": "NCT03281577", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03310580", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03334396", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03353350", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03384745", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": "120 mg normal load group left out although comparable"}
+{"nct": "NCT03389750", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": false, "note": "drug liking score, abuse potential"}
+{"nct": "NCT03443414", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03496571", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "dose is the target reached at third infusion; first two infusions equal"}
+{"nct": "NCT03528681", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": null, "note": "values are ratios to placebo, below 1 is better; 10 g TID was open-label"}
+{"nct": "NCT03554772", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": "sign presumably change in pain (negative is better); not stated"}
+{"nct": "NCT03575104", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03580356", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03607422", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03636061", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03663101", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03713684", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03732807", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": "10 mg group has no effect in the sheet"}
+{"nct": "NCT03770728", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03809546", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": null, "note": "healthy volunteers, mood scale; standard errors look far too small"}
+{"nct": "NCT03861936", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03899259", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT03934099", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT03952559", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": "younger children got half the listed dose in every group; ratios unchanged"}
+{"nct": "NCT03964350", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": false, "note": "subjective drug effects of alcohol in volunteers"}
+{"nct": "NCT03985293", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "2.5 mg twice daily group left out"}
+{"nct": "NCT04033445", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT04056325", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT04109547", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT04189484", "dose_ok": true, "right_doses": null, "fair": true, "kind": "challenge", "benefit": true, "note": "healthy subjects, single dose"}
+{"nct": "NCT04233801", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT04270760", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "every 24 weeks read as 182 days instead of 168; group 4 is 8% low"}
+{"nct": "NCT04329104", "dose_ok": true, "right_doses": null, "fair": true, "kind": "event", "benefit": true, "note": ""}
+{"nct": "NCT04474197", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT04568434", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT04599855", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT04634409", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "two antibodies in fixed 1:2 ratio; dose read from the first one"}
+{"nct": "NCT04667377", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "0.6 mg group left out"}
+{"nct": "NCT04771273", "dose_ok": true, "right_doses": null, "fair": false, "kind": "measured", "benefit": true, "note": "groups by dose actually reached, not as randomised; only those reaching maintenance"}
+{"nct": "NCT04815967", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT04867434", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT04886518", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT04972968", "dose_ok": true, "right_doses": null, "fair": true, "kind": "event", "benefit": true, "note": ""}
+{"nct": "NCT05024032", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT05061693", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05139810", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05223868", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05304611", "dose_ok": true, "right_doses": null, "fair": true, "kind": "event", "benefit": true, "note": ""}
+{"nct": "NCT05321082", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT05363670", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT05415722", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT05496465", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05546476", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT05600036", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05687903", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05724199", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05861427", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05931367", "dose_ok": true, "right_doses": null, "fair": true, "kind": "felt", "benefit": true, "note": ""}
+{"nct": "NCT05971940", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT06097663", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": "effects are predictions of an Emax model, not separate group results"}
+{"nct": "NCT06164743", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}
+{"nct": "NCT06362759", "dose_ok": false, "right_doses": [25, 50, 45], "fair": true, "kind": "measured", "benefit": true, "note": "15 mg was monthly, 25 and 50 mg every 90 days; amounts per 90 days"}
+{"nct": "NCT06712836", "dose_ok": true, "right_doses": null, "fair": true, "kind": "measured", "benefit": true, "note": ""}

@@ -1,0 +1,72 @@
+what,group,ratio,lo,hi,trials,events,people
+death,a tenth or less,1.1132,0.9206,1.4438,211,290,26307
+death,a sixth to a quarter,0.9832,0.8991,1.0964,482,2381,82584
+death,a third,0.9431,0.8384,1.0353,409,966,83377
+death,a half,1.0015,0.9319,1.0677,1024,2973,186937
+death,0.6 to 0.9,1.0084,0.9616,1.0551,461,3636,80665
+death,all of a half or less,0.9882,0.9402,1.0369,1595,6388,343500
+death,all,0.9948,0.9595,1.0303,1818,9700,407574
+death,with a placebo group,0.9912,0.9367,1.0349,1465,4662,316973
+death,without,0.9982,0.9463,1.0611,353,5038,90601
+death,cancer,1.0326,0.9875,1.0756,103,4756,19793
+death,not cancer,0.9588,0.9020,1.0126,1715,4944,387781
+death,5 % or more died,1.0300,0.9981,1.0662,117,7326,23502
+death,1 to 5 % died,0.9176,0.8443,1.0360,186,1966,72267
+death,"not cancer, 5 % or more died",1.0220,0.9671,1.0814,60,2685,11861
+serious event,a tenth or less,0.9888,0.9199,1.0546,461,3233,61571
+serious event,a sixth to a quarter,0.9930,0.9501,1.0165,886,19126,156891
+serious event,a third,0.9831,0.9548,1.0146,752,16513,151444
+serious event,a half,0.9730,0.9541,0.9950,1987,27551,427476
+serious event,0.6 to 0.9,0.9752,0.9494,0.9998,903,22590,200845
+serious event,all of a half or less,0.9793,0.9625,0.9932,3021,63111,723734
+serious event,all,0.9771,0.9625,0.9898,3477,83747,891476
+serious event,with a placebo group,0.9800,0.9641,0.9936,2727,60197,682575
+serious event,without,0.9700,0.9410,0.9974,750,23550,208901
+serious event,cancer,0.9188,0.8801,0.9580,212,10218,42083
+serious event,not cancer,0.9858,0.9718,0.9985,3265,73529,849393
+any event,a tenth or less,0.8907,0.8676,0.9131,461,23081,61599
+any event,a sixth to a quarter,0.9116,0.8940,0.9275,885,54514,156644
+any event,a third,0.9490,0.9346,0.9617,752,75678,151653
+any event,a half,0.9518,0.9423,0.9609,1986,171684,427305
+any event,0.6 to 0.9,0.9700,0.9582,0.9810,902,102219,200809
+any event,all of a half or less,0.9458,0.9385,0.9532,3020,295880,723664
+any event,all,0.9540,0.9476,0.9605,3476,380871,891371
+any event,with a placebo group,0.9449,0.9375,0.9518,2727,282319,682529
+any event,without,0.9793,0.9666,0.9923,749,98552,208842
+any event,cancer,0.9771,0.9623,0.9897,211,30227,42032
+any event,not cancer,0.9519,0.9448,0.9587,3265,350644,849339
+left the trial,a tenth or less,0.9152,0.8662,0.9672,367,8658,51646
+left the trial,a sixth to a quarter,0.9259,0.8903,0.9579,679,23337,126596
+left the trial,a third,0.9433,0.9155,0.9648,583,32757,133735
+left the trial,a half,0.9528,0.9360,0.9683,1493,64778,351689
+left the trial,0.6 to 0.9,0.9598,0.9397,0.9800,692,35194,170798
+left the trial,all of a half or less,0.9495,0.9363,0.9618,2274,118129,599849
+left the trial,all,0.9557,0.9452,0.9665,2622,148124,744323
+left the trial,with a placebo group,0.9491,0.9370,0.9608,2086,112310,568901
+left the trial,without,0.9755,0.9472,0.9997,536,35814,175422
+left the trial,cancer,1.0076,0.9897,1.0255,168,17021,33103
+left the trial,not cancer,0.9486,0.9365,0.9609,2454,131103,711220
+death,up to half a year,0.9789,0.8842,1.0261,1060,2106,174021
+death,half a year to a year,1.0931,0.8683,1.2785,306,504,67868
+death,over a year,0.9945,0.9500,1.0431,427,7078,162917
+death,over two years,0.9961,0.9408,1.0539,168,5641,73760
+death,heart and vessels,0.9870,0.9033,1.1255,145,2504,47960
+death,lungs,0.9787,0.7969,1.1173,127,561,36758
+death,infections,1.0169,0.9130,1.1771,170,683,32854
+death,"diabetes, weight, blood fats",0.9586,0.7359,1.3010,181,238,55493
+death,"brain, nerves, mind",0.8409,0.6664,1.0992,339,194,83409
+death,"joints, skin, gut",0.6247,0.4727,0.9122,232,164,50525
+death,other illnesses,0.9711,0.8518,1.0914,514,476,76838
+serious event,up to half a year,0.9773,0.9533,1.0013,2263,21490,479837
+serious event,half a year to a year,0.9723,0.9358,1.0100,505,9626,125399
+serious event,over a year,0.9784,0.9590,0.9945,638,52364,275097
+serious event,over two years,0.9708,0.9397,0.9892,251,37217,142804
+serious event,heart and vessels,0.9938,0.9761,1.0111,281,32724,150576
+serious event,lungs,0.9746,0.9272,1.0244,285,6270,80139
+serious event,infections,1.0628,0.9935,1.1561,275,3805,59456
+serious event,"diabetes, weight, blood fats",1.0256,0.9811,1.0784,394,7710,112523
+serious event,"brain, nerves, mind",0.9386,0.8937,0.9832,630,6654,160854
+serious event,"joints, skin, gut",0.9409,0.8954,0.9866,403,6734,96951
+serious event,other illnesses,0.9766,0.9389,1.0165,984,8660,182728
+death,every trial,0.9913,0.9559,1.0256,2214,11184,458210
+serious event,every trial,0.9766,0.9636,0.9890,4102,92736,978443

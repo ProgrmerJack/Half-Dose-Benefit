@@ -1,0 +1,29 @@
+group,half,lo,hi,trials
+Begun before 2008,0.839,0.800,0.878,102
+2008 to 2013,0.817,0.790,0.843,212
+2014 to 2019,0.804,0.774,0.835,163
+2020 or later,0.865,0.820,0.911,66
+Phase 2,0.819,0.793,0.845,235
+Phase 3,0.834,0.813,0.856,264
+Company sponsor,0.824,0.807,0.841,527
+Other sponsor,0.774,0.647,0.883,16
+Fewer than 200 people,0.786,0.750,0.823,147
+200 to 599,0.824,0.800,0.847,234
+600 or more,0.853,0.824,0.880,162
+Medicine approved in the US,0.842,0.823,0.861,369
+Not approved,0.779,0.747,0.808,174
+Protein or peptide,0.856,0.827,0.885,122
+Small molecule or other,0.811,0.791,0.830,421
+Two doses tested,0.818,0.794,0.842,304
+Three,0.835,0.799,0.873,129
+Four or more,0.820,0.788,0.852,110
+Difference as reported by the sponsor,0.832,0.813,0.850,339
+Difference computed from the groups,0.808,0.776,0.839,204
+Outcome: share of people,0.826,0.770,0.877,78
+Outcome: ratio,0.820,0.774,0.865,52
+Outcome: mean,0.821,0.803,0.839,411
+Main outcome within 4 weeks,0.799,0.764,0.837,147
+After 5 to 13 weeks,0.836,0.809,0.865,216
+After 14 to 26 weeks,0.826,0.796,0.855,130
+After more than 26 weeks,0.840,0.781,0.904,32
+24 weeks or more,0.836,0.807,0.865,109

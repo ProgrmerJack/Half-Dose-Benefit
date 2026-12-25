@@ -1,0 +1,9 @@
+check,share,lo,hi,trials
+Dose exactly that of the label,0.8171,0.7865,0.8467,149
+No titration in the description of the trial,0.8177,0.7854,0.8474,138
+No loading or induction dose in the description,0.8086,0.7742,0.8426,127
+"Highest dose tested, rescue treatment or imputation mentioned",0.8590,0.8261,0.8895,95
+"Highest dose tested, neither mentioned",0.8150,0.7967,0.8342,448
+"Highest dose tested, same amount given half as often",0.8703,0.7964,0.9554,21
+Without ustekinumab (lowest of all medicines left out),0.8131,,,144
+Without febuxostat (highest),0.8279,,,147

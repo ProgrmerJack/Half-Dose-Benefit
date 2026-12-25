@@ -1,0 +1,23 @@
+what,medicines
+medicines with both doses,104.0000
+approved dose beats placebo,96.0000
+half beats placebo,84.0000
+keeps more than 50 %,60.0000
+keeps less than 50 %,0.0000
+keeps more than 67 %,28.0000
+keeps less than 67 %,2.0000
+keeps more than 80 %,8.0000
+keeps less than 80 %,6.0000
+approved dose better than half,26.0000
+expected to pass if every half dose kept 50 %,2.3998
+expected to pass if every half dose kept 70 %,38.5144
+expected to pass if every half dose kept 82 %,58.6515
+expected to pass if every half dose kept 90 %,68.1923
+expected to pass if every half dose kept 100 %,76.7560
+fixed margin: upper limit of the loss below half of the lower limit of the effect,26.0000
+z values of the trials added up: approved dose beats placebo,96.0000
+z values of the trials added up: passes,62.0000
+z values of the trials added up: keeps less,0.0000
+clearest trial of each medicine only: approved dose beats placebo,97.0000
+clearest trial of each medicine only: passes,51.0000
+clearest trial of each medicine only: keeps less,1.0000

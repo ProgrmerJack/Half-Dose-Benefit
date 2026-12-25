@@ -1,0 +1,168 @@
+{"nct": "NCT00045942", "use": true, "k": 2, "cls": ["Overall response"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00060944", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT00067808", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT00073008", "use": true, "k": 0, "cls": ["Complete response", "Partial response"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00077857", "use": true, "k": 1, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00089999", "use": true, "k": 0, "cls": ["CR", "PR"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00090363", "use": true, "k": 3, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00093964", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00099437", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00114166", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT00123474", "use": true, "k": 2, "cls": ["6 Months*"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00124748", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {"800 mg": 800}, "why": ""}
+{"nct": "NCT00179621", "use": true, "k": 6, "cls": ["Complete remission", "Partial remission"], "kind": "alone", "drop": [], "dose": {"10 mg": 7.5}, "why": ""}
+{"nct": "NCT00190671", "use": true, "k": 0, "cls": ["Complete Response", "Partial Response"], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00191191", "use": true, "k": 0, "cls": ["Complete Response (CR)", "Partial Response (PR)"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00237185", "use": true, "k": 0, "cls": ["Complete response", "Partial response"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00246012", "use": true, "k": 8, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00264004", "use": true, "k": 3, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00274456", "use": true, "k": 0, "cls": ["Independent reader assessed ORR"], "kind": "alone", "drop": ["q3w"], "dose": {}, "why": ""}
+{"nct": "NCT00278889", "use": true, "k": 1, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00281528", "use": true, "k": 0, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00305448", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00313170", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00321711", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT00327171", "use": true, "k": 9, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00333775", "use": true, "k": 1, "cls": ["Complete response", "Partial response"], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00343460", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT00376623", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00410163", "use": true, "k": 10, "cls": ["All responders"], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00410813", "use": true, "k": 1, "cls": ["Partial Response"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00416624", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT00418665", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT00422032", "use": true, "k": 0, "cls": ["Complete Response", "Hematologic Improvement"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00463385", "use": false, "why": "outcome is not a response of the cancer (anaemia, prostate antigen, duration of remission, precancer)"}
+{"nct": "NCT00469209", "use": true, "k": 0, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00494221", "use": true, "k": 1, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00494780", "use": true, "k": 9, "cls": ["Responder, *"], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00508001", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00549848", "use": false, "why": "outcome is not a response of the cancer (anaemia, prostate antigen, duration of remission, precancer)"}
+{"nct": "NCT00593827", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT00604890", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00618618", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT00618722", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT00628251", "use": true, "k": 1, "cls": ["Complete response", "Number of Partial responders"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00661427", "use": true, "k": 0, "cls": ["Partial Response (PR)"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00700180", "use": true, "k": 3, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00705016", "use": true, "k": 2, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00710710", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT00729053", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00760929", "use": true, "k": 2, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00804856", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT00804908", "use": true, "k": 4, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00849667", "use": true, "k": 5, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00911443", "use": true, "k": 2, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT00940225", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT00963105", "use": false, "why": "dose raised step by step from different starting doses"}
+{"nct": "NCT00999830", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01007448", "use": true, "k": 0, "cls": ["CR", "CCR", "PR"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01008475", "use": true, "k": 4, "cls": ["CR", "PR"], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01084252", "use": true, "k": 2, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01131078", "use": true, "k": 11, "cls": [], "kind": "add-on", "drop": [], "dose": {"(1250": 17500, "(650": 13650}, "why": ""}
+{"nct": "NCT01183858", "use": true, "k": 2, "cls": ["Complete Response", "Partial Response"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01186744", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01209598", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT01211483", "use": true, "k": 4, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01222286", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01256424", "use": false, "why": "outcome is not a response of the cancer (anaemia, prostate antigen, duration of remission, precancer)"}
+{"nct": "NCT01276639", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01284348", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01294644", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01300351", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01305577", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01308567", "use": true, "k": 3, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01308580", "use": true, "k": 3, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01309737", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01317641", "use": true, "k": 7, "cls": ["RECIST response CR+PR"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01319422", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {"4 mg/d": 3}, "why": ""}
+{"nct": "NCT01327053", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01335009", "use": false, "why": "numbers not usable"}
+{"nct": "NCT01354431", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01360840", "use": true, "k": 3, "cls": ["Tumor response"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01369498", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01401062", "use": false, "why": "numbers not usable"}
+{"nct": "NCT01414205", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01437787", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01450696", "use": true, "k": 6, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01453205", "use": true, "k": 0, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01466153", "use": true, "k": 0, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01479465", "use": true, "k": 2, "cls": [], "kind": "add-on", "drop": ["Part A"], "dose": {}, "why": ""}
+{"nct": "NCT01485861", "use": true, "k": 30, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01496313", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01505530", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01515189", "use": true, "k": 2, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01519089", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01546623", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT01565668", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01602224", "use": true, "k": 13, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01657799", "use": true, "k": 1, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01673646", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01696032", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT01704287", "use": true, "k": 4, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01746225", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT01799889", "use": true, "k": 5, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01805791", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01815424", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT01866319", "use": true, "k": 2, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01896479", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT01905657", "use": true, "k": 4, "cls": ["All PD-L1 Positive"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01925612", "use": true, "k": 3, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01981850", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT01986348", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02014558", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02083185", "use": false, "why": "outcome is not a response of the cancer (anaemia, prostate antigen, duration of remission, precancer)"}
+{"nct": "NCT02093663", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT02147990", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02186301", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02201524", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT02279862", "use": false, "why": "outcome is not a response of the cancer (anaemia, prostate antigen, duration of remission, precancer)"}
+{"nct": "NCT02305563", "use": true, "k": 7, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02322281", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02384239", "use": true, "k": 3, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02426086", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02463032", "use": true, "k": 2, "cls": ["CR", "PR"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02467270", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02491892", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02501473", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02518113", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02536300", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02554812", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02627677", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02630693", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT02654990", "use": true, "k": 0, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02702388", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02712723", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT02773030", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT02873338", "use": true, "k": 0, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02984683", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02989922", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT02996110", "use": true, "k": 0, "cls": ["Track 2"], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT03110107", "use": true, "k": 5, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT03120949", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT03146663", "use": true, "k": 0, "cls": ["Complete response", "Partial response"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT03248492", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT03369223", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT03516981", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT03525678", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT03637491", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT03677596", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT03717415", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT03778229", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT03822468", "use": true, "k": 0, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT04023526", "use": true, "k": 4, "cls": [], "kind": "add-on", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT04032704", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT04045613", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT04137107", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT04214288", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": ["300mg"], "dose": {}, "why": ""}
+{"nct": "NCT04489771", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT04604132", "use": false, "why": "dose groups entered one after another or not assigned by chance"}
+{"nct": "NCT04644237", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT04666259", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}
+{"nct": "NCT04744831", "use": true, "k": 0, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT04884191", "use": true, "k": 0, "cls": ["End of Week 24"], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT05021900", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT05064358", "use": true, "k": 11, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT05156125", "use": false, "why": "not cancer, or a medicine against side effects of treatment"}
+{"nct": "NCT05218499", "use": true, "k": 1, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT05551117", "use": true, "k": 2, "cls": [], "kind": "alone", "drop": [], "dose": {}, "why": ""}
+{"nct": "NCT05678257", "use": false, "why": "groups differ in more than the dose (schedule, infusion time, form) or have the same total amount"}

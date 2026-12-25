@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite the paper and the archive below.
+title: "Half the approved dose of medicines keeps four-fifths of their benefit: data, results and code"
+type: software
+authors:
+  - family-names: Ashuraliyev
+    given-names: Abduxoliq
+    affiliation: Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan
+    orcid: https://orcid.org/0009-0003-5482-5526
+version: 1.0.0
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25629680
+repository-code: https://github.com/ProgrmerJack/Half-Dose-Benefit
+# licences: see README.md; the code is under MIT, the data under the terms listed in data/README.md
+keywords:
+  - dose-response
+  - randomized trials
+  - ClinicalTrials.gov
+  - meta-analysis
+  - drug labels
+  - reproducibility

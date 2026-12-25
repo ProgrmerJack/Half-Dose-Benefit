@@ -1,0 +1,11 @@
+# text of the paper: not public while under review
+manuscript/
+# records of the sources: in the archive on Zenodo, see data/README.md
+data/raw/
+# built by the pipeline
+data/derived/
+# new downloads of stage 00
+data/fresh/
+__pycache__/
+.venv/
+.ruff_cache/

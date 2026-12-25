@@ -1,0 +1,8 @@
+group,share,lo,hi,millions,m_lo,m_hi,sample
+highest dose or more,0.3553,0.3414,0.3691,26.4563,24.6293,28.2834,2211
+between half and highest,0.0379,0.0318,0.0440,3.2752,2.7191,3.8314,224
+about half,0.2422,0.2296,0.2547,19.5624,18.0279,21.0968,1496
+less than half,0.3647,0.3496,0.3797,28.0426,26.1203,29.9649,2150
+half or less,0.6069,0.5918,0.6219,42.4471,39.8416,45.0527,3646
+"highest dose, unknown filled in",,,,34.7125,32.3153,37.1097,0
+"half or less, unknown filled in",,,,53.4047,50.1266,56.6829,0
