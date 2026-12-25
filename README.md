@@ -90,7 +90,7 @@ Each script starts with the question it answers, the files it reads and writes, 
 │   └── download.py              used by stage 00 only
 ├── pipeline/
 │   ├── 00_fetch_inputs/         downloads (not needed for a rerun; new files go to data/fresh/)
-│   ├── 01_read_trials/          doses, effects, adverse events and medicine of every trial; sheets for reading by eye
+│   ├── 01_read_trials/          doses, effects, adverse events and medicine of every trial; sheets for reading
 │   ├── 02_benefit/              share of the benefit kept: highest dose, approved dose, fields, medicines, cancer
 │   ├── 03_harm/                 side effects, leaving the trial, deaths and serious adverse events
 │   ├── 04_tests_of_the_rule/    second program, checks, forecast, running trials, who bears the loss
@@ -111,7 +111,7 @@ Folders are given by their number.
 
 | Paper | Script |
 |---|---|
-| Abstract, Fig. 1a and c, Extended Data Table 2 (approved dose) | `02/approved_dose.py` |
+| Abstract, Fig. 1a and c, Extended Data Table 2, Supplementary Tables 5, 7 and 8 (approved dose) | `02/approved_dose.py` |
 | Fig. 1b, Supplementary Tables 19 and 28 (of 100 patients) | `02/patients_who_reach_a_goal.py` |
 | Fig. 1d, Supplementary Table 30 (forecast) | `04/forecast.py` |
 | Fig. 2, Supplementary Tables 2, 18 and 31 (half the dose as a new medicine) | `05/half_as_a_new_medicine.py` |

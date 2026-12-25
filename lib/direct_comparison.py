@@ -18,7 +18,7 @@ def read_doses_with_or_without_placebo(G):
     return r
 
 
-LEFT_OUT = ["NCT00620542", "NCT01777568"]  # read by eye: a run-in period; oxygen in the breathing gas
+LEFT_OUT = ["NCT00620542", "NCT01777568"]  # read one by one: a run-in period; oxygen in the breathing gas
 
 STEPWISE = re.compile(r"\b(?:cohort|panel|escalat|part|stage|group [a-z0-9]+:|dose level|sad|mad|phase 1)\b", re.I)
 

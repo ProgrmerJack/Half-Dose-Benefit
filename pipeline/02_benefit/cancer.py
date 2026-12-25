@@ -87,7 +87,7 @@ def pairs(E):
     return pd.DataFrame(L, columns="nct x el nl et nt low top kind out".split())
 
 
-# ---------- time without progression and survival: medians by dose in the trials kept above and in 43 more, read one by one (data/derived/reading/cancer_time.jsonl)
+# ---------- time without progression and survival: medians by dose in the trials kept above and in 43 more, read one by one (data/readings/cancer_time.jsonl)
 VT = {v["nct"]: v for v in map(json.loads, open(READINGS / "cancer_time.jsonl"))}
 
 KIND = {n: v["kind"] for q in (V, VT) for n, v in q.items() if v["use"]}

@@ -28,7 +28,7 @@ BAD = re.compile(
     re.I,
 )
 
-# read by eye, taken out by content alone: safety counts, outcomes that run the other way, relapses possible only after a response, measurements
+# read one by one, taken out by content alone: safety counts, outcomes that run the other way, relapses possible only after a response, measurements
 LEFT_OUT = {
     "clots": "NCT00852397",
     "death": "NCT00514683 NCT00804908 NCT02563067 NCT04806503 NCT02951312 NCT04003103 NCT04649151 NCT04796896 NCT05975099 NCT00888355 NCT02413372",
