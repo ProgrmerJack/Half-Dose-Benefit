@@ -8,30 +8,30 @@ Every number that the paper reports, recomputed from the files in `results/` and
 | 1 | abstract, half | four-fifths of the benefit (82%; 95% confidence interval, 79–85%; 150 randomized trials of 75 medicines) |
 | 2 | trials | In 311 trials of 133 medicines, with 181,807 participants |
 | 3 | half | 82% (79–85%; 150 trials of 75 medicines) |
-| 4 | third | A third of the dose kept 74% (68–80% |
-| 5 | quarter | a quarter 63% (53–71% |
-| 6 | tenth to fifth | a tenth to a fifth still 56% (49–63% |
+| 4 | third | A third of the dose kept 74% (68–80%) |
+| 5 | quarter | a quarter 63% (53–71%) |
+| 6 | tenth to fifth | a tenth to a fifth still 56% (49–63%) |
 | 7 | half, none chosen | 82% (79–85%) in all 236 trials that tested half |
 | 8 | one trial a medicine | 81% (77–86%) with a single trial for each medicine |
-| 9 | one recommended dose | where the label recommends one dose only, half of it kept 86% (81–91% |
+| 9 | one recommended dose | where the label recommends one dose only, half of it kept 86% (81–91%) |
 | 10 | meta-analysis | 81% (77–84%) in a conventional random-effects meta-analysis |
 | 11 | double-blind, exact label dose | Of the 150 trials, 149 were double-blind and 149 gave exactly the dose of the label |
 | 12 | half as often | given half as often, it kept 87% (80–96%; 21 trials) |
 | 13 | rescue | 86% (83–89%) in trials that mention rescue treatment or imputed values and 82% (80–83%) in the others |
-| 14 | after approval | in the 41 trials that began after the medicine had been approved, half the dose kept 78% (70–86% |
+| 14 | after approval | in the 41 trials that began after the medicine had been approved, half the dose kept 78% (70–86%) |
 | 15 | double | Twice the dose achieved 101% (98–105%; 74 trials) |
-| 16 | three to five times | three to five times the dose 120% (109–132% |
+| 16 | three to five times | three to five times the dose 120% (109–132%) |
 | 17 | double, gain | the trials show 1% (−2 to 5%) |
 | 18 | main set | In 865 trials with 399,749 participants |
-| 19 | half, highest | half of the highest dose kept 82% (81–84% |
-| 20 | quarter, highest | a quarter 67% (63–71% |
-| 21 | tenth, highest | a tenth 59% (54–64% |
-| 22 | twentieth | a twentieth 45% (39–50% |
+| 19 | half, highest | half of the highest dose kept 82% (81–84%) |
+| 20 | quarter, highest | a quarter 67% (63–71%) |
+| 21 | tenth, highest | a tenth 59% (54–64%) |
+| 22 | twentieth | a twentieth 45% (39–50%) |
 | 23 | felt | (83%, 80–85%) |
 | 24 | measured | (82%, 80–84%) |
-| 25 | felt and measured at a tenth | (50% against 64% at a tenth |
+| 25 | felt and measured at a tenth | 50% against 64% at a tenth |
 | 26 | each halving | 14.5 percentage points (13.4–15.6) |
-| 27 | second program | found 83% (81–85% |
+| 27 | second program | found 83% (81–85%) |
 | 28 | hard outcomes | half of the highest dose kept 86% (70–102%; 138 trials, used whatever their result) |
 | 29 | fields | between 70% (blood and kidneys) and 89% (lungs) in 14 fields, with 84% in all other illnesses together |
 | 30 | abstract, fields | varied little between 14 fields of medicine |
@@ -39,16 +39,16 @@ Every number that the paper reports, recomputed from the files in `results/` and
 | 32 | Q | Q = 23.8 on 14 |
 | 33 | length | 80% (76–84%) when the main outcome was measured within 4 weeks and 84% (78–90%) when it was measured after more than 26 |
 | 34 | long trials | only 32 of the 543 trials with half the dose |
-| 35 | early and late | In the 65 trials that reported the same benefit more than once up to their main time point, half the dose kept 82% of it at first (median, week 2) and 83% at last (week 12 |
+| 35 | early and late | In the 65 trials that reported the same benefit more than once up to their main time point, half the dose kept 82% of it at first (median, week 2) and 83% at last (week 12) |
 | 36 | late, long | In the 14 that reported the same benefit early and again after 24 weeks or more, the share kept fell from 89% to 79% (change −10 points, −19 to 0) |
 | 37 | early and late, none chosen | the change was 2 points (−4 to 8; 73 trials), and −6 points (−15 to 8; 17 trials) |
 | 38 | subgroups | before 2008 (84%) and since 2020 (86%), in phase 2 (82%) and phase 3 (83%), and for proteins and peptides (86%) and other medicines (81%) |
 | 39 | side effects, half | 67% (58–75%; 224 trials) of the extra cases |
-| 40 | side effects, quarter | a quarter 43% (28–67% |
-| 41 | side effects, double | twice the dose brought 136% (109–172% |
+| 40 | side effects, quarter | a quarter 43% (28–67%) |
+| 41 | side effects, double | twice the dose brought 136% (109–172%) |
 | 42 | abstract, side effects | two-thirds of the side effects (67%; 58–75%) |
-| 43 | same trials | 14 percentage points (5–23) more of the benefit than of the side effects (393 trials |
-| 44 | same trials, approved | for the approved dose 11 points, −2 to 24, 113 trials) |
+| 43 | same trials | 14 percentage points (5–23) more of the benefit than of the side effects (393 trials) |
+| 44 | same trials, approved | for the approved dose 11 points, −2 to 24, 113 trials |
 | 45 | quit for side effects | 3.5% of participants stopped treatment because of adverse events, against 4.2% on the approved dose and 3.4% on placebo |
 | 46 | their difference | 0.6 points, 0.3–1.0; 190 trials |
 | 47 | leaving | In 1,934 trials with 742,088 participants |
@@ -91,7 +91,7 @@ Every number that the paper reports, recomputed from the files in `results/` and
 | 84 | forecast, place | was 6.7 times the dose of half-maximal effect in the later and 5.2 times in the earlier trials (ratio 1.3, 0.9–1.8) |
 | 85 | forecast, methods | divided into 486 begun before 2014 and 271 begun later |
 | 86 | forecast, other years | changed neither forecast nor result at half the dose by more than one percentage point |
-| 87 | cancer | half the dose kept 85% (73–95%) of the responses (26 trials, 3,311 patients), a third of the dose or less 80% (63–93%; 16 trials), and all lower doses together 90% (84–95%; 68 trials, 10,915 patients |
+| 87 | cancer | half the dose kept 85% (73–95%) of the responses (26 trials, 3,311 patients), a third of the dose or less 80% (63–93%; 16 trials), and all lower doses together 90% (84–95%; 68 trials, 10,915 patients) |
 | 88 | cancer, read | We read 168 candidate trials one by one and kept the 106 in which |
 | 89 | cancer, left out | read the 168 trials found. The 62 left out were |
 | 90 | cancer, times | in the 84 trials that reported them by dose |
@@ -103,9 +103,9 @@ Every number that the paper reports, recomputed from the files in `results/` and
 | 96 | spread, simulated | the method returned 92% when a few lost everything and 0% when everyone lost a little |
 | 97 | lose everything | at most 6 of 100 can lose the whole benefit on half the dose (4 if all respond alike to the full dose, 8 if their responses differ by half), against 18 if a few bore the whole loss |
 | 98 | spread, symptoms | (14%, −21 to 48%) |
-| 99 | spread, strong medicines | would have widened the spread at half the dose by 16%; it changed by −1% (−4 to 3%; 82 trials |
+| 99 | spread, strong medicines | would have widened the spread at half the dose by 16%; it changed by −1% (−4 to 3%; 82 trials) |
 | 100 | goals | In 92 trials it kept 85% (81–89%) of the extra patients who reached the easiest goal and 75% (69–80%) of those who reached the hardest |
-| 101 | goals, difference | (difference 11 points, 5–16 |
+| 101 | goals, difference | difference 11 points, 5–16 |
 | 102 | goals, legend | (half the dose, 92 trials; a third or less, 67 trials) |
 | 103 | goals, shifted | the hardest goal would keep 81% at half the dose |
 | 104 | passed | the approved dose beat placebo (two-sided *P* < 0.05) in 211 of the 236 that tested both, and half of it did so in 186 of these (88%, 83–92%) and in 131 of the 140 in phase 3 (94%) |
@@ -158,8 +158,8 @@ Every number that the paper reports, recomputed from the files in `results/` and
 | 151 | wrong matches | removed 35 trials |
 | 152 | two or more dose trials | two or more dose trials (355) |
 | 153 | weeks | after a median of 12 weeks |
-| 154 | no limit | without any limit on the weight of single trials (82%) and for the median of the single trials (83%; |
+| 154 | no limit | without any limit on the weight of single trials (82%) and for the median of the single trials (83%;) |
 | 155 | ceiling | 78% (65–93%) when no group exceeded 60% |
 | 156 | wide range | 84% (80–87%) in trials with a wide range of doses |
-| 157 | all groups reported | 82% (80–84%) in trials that reported every dose group they had registered (590 of 607 |
+| 157 | all groups reported | 82% (80–84%) in trials that reported every dose group they had registered (590 of 607) |
 | 158 | programs agree | within 0.02 in 99% of 647 shared comparisons |

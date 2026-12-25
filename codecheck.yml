@@ -76,4 +76,4 @@ manifest:
     comment: Extended Data Fig. 2
   - file: figures/output/ed_fig3_leaving_the_trial.png
     comment: Extended Data Fig. 3
-codechecker: (open)
+codechecker: []

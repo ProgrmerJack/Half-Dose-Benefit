@@ -62,7 +62,7 @@ Every script also runs on its own, for example `python pipeline/05_consequences/
 ## Where to start reading
 
 1. `lib/group_doses.py`: how a program finds out which groups of a trial took different doses of one and the same medicine, and how much.
-2. `lib/share_kept.py`: the measure behind nearly all results, in 100 lines.
+2. `lib/share_kept.py`: the measure behind nearly all results, in about a hundred lines.
 3. `pipeline/02_benefit/approved_dose.py`: the main result, with the label doses in `lib/label_doses.py`.
 4. `pipeline/04_tests_of_the_rule/checks.py`: what could break it.
 5. `pipeline/05_consequences/half_as_a_new_medicine.py`: half the dose, tested as if it were a new medicine.

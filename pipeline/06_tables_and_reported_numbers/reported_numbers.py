@@ -817,8 +817,18 @@ TABLES = "\n\n".join(
     ED[k].strip().replace("Table @", f"Table {i}")
     for i, k in enumerate(("checks", "dose", "kinds", "cancer", "deaths", "spread", "people"), 1)
 )
+
+
+def closed(s):
+    """a piece of a sentence with its brackets closed"""
+    n = s.count("(") - s.count(")")
+    if n == 0:
+        return s
+    return s.rstrip(")") if n < 0 else s[1:] if s.startswith("(") else s + ")"
+
+
 if __name__ == "__main__":
     (RESULTS / "extended_data_tables.md").write_text("# Extended Data Tables\n\n" + TABLES + "\n")
-    F = [f"| {i} | {n} | {s.replace('|', '/')} |" for i, (n, s) in enumerate(((n, s) for n, s in L if n != "software"), 1)]
+    F = [f"| {i} | {n} | {closed(s).replace('|', '/')} |" for i, (n, s) in enumerate(((n, s) for n, s in L if n != "software"), 1)]
     (DOCS / "FINDINGS.md").write_text(FINDINGS + "\n".join(F) + "\n")
     print(len(L), "reported statements recomputed")
